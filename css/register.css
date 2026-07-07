@@ -1,0 +1,147 @@
+/* ===========================
+   REGISTER PAGE
+=========================== */
+
+.register-page{
+    background: linear-gradient(135deg,#0d6efd,#6ea8fe);
+    min-height:100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.overlay{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 15px;
+}
+
+/* Card */
+
+.card{
+    border-radius:20px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+/* Heading */
+
+.card h2{
+    font-weight:700;
+}
+
+.card p{
+    font-size:15px;
+}
+
+/* Labels */
+
+.form-label{
+    font-weight:600;
+    color:#333;
+}
+
+/* Inputs */
+
+.form-control,
+.form-select{
+
+    height:50px;
+
+    border-radius:10px;
+
+    border:1px solid #ced4da;
+
+    transition:.3s;
+
+}
+
+/* Focus */
+
+.form-control:focus,
+.form-select:focus{
+
+    border-color:#0d6efd;
+
+    box-shadow:0 0 10px rgba(13,110,253,.2);
+
+}
+
+/* Placeholder */
+
+.form-control::placeholder{
+
+    color:#999;
+
+}
+
+/* Button */
+
+.btn-primary{
+
+    border-radius:10px;
+
+    padding:12px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+.btn-primary:hover{
+
+    background:#0b5ed7;
+
+}
+
+/* Login Link */
+
+a{
+
+    text-decoration:none;
+
+}
+
+a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* Checkbox */
+
+.form-check-label{
+
+    color:#555;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.card{
+
+padding:20px;
+
+}
+
+.card h2{
+
+font-size:26px;
+
+}
+
+.btn-primary{
+
+font-size:16px;
+
+}
+
+}
